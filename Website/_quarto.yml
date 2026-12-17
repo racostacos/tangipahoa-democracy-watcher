@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - public-officials.qmd
+    - public-meetings.qmd
+    - government-decisions.qmd
+    - public-finances.qmd
+    - institutions.qmd
+    - laws-and-procedures.qmd
+website:
+  title: Tangipahoa Democracy Watcher
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: public-officials.qmd
+        text: Public officials
+      - href: public-meetings.qmd
+        text: Public meetings
+      - href: government-decisions.qmd
+        text: Government decisions
+      - href: public-finances.qmd
+        text: Public finances
+      - href: institutions.qmd
+        text: Institutions
+      - href: laws-and-procedures.qmd
+        text: Laws and procedures
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: false
+    page-layout: full

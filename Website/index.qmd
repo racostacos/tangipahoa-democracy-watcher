@@ -1,0 +1,50 @@
+---
+title: "Tangipahoa Democracy Watcher"
+---
+
+Independent, nonpartisan documentation of public institutions, officials, meetings, decisions, finances and governing authority in Tangipahoa Parish.
+
+## Public officials
+
+Review documented offices, officeholder records, roll-call positions and unresolved coverage issues.
+
+[Browse public officials](public-officials.qmd)
+
+## Public meetings
+
+Explore meeting dates, agenda and minutes references, recordings and documented limitations.
+
+[Browse public meetings](public-meetings.qmd)
+
+## Government decisions
+
+Review documented actions, ordinance adoption records and recorded member positions.
+
+[Browse government decisions](government-decisions.qmd)
+
+## Public finances
+
+Review audit reports, budget comparisons and financial decision records.
+
+[Browse public finances](public-finances.qmd)
+
+## Institutions
+
+Browse public institution identities, leadership observations, board appointments and governance gaps.
+
+[Browse institutions](institutions.qmd)
+
+## Laws and procedures
+
+Browse local legal provisions, statewide statutory references and unresolved legal coverage questions.
+
+[Browse laws and procedures](laws-and-procedures.qmd)
+
+
+
+
+
+
+## Coverage
+
+The research baseline is partial. Records not located, reported vacancies and unresolved discrepancies remain documented. Coverage gaps do not by themselves establish misconduct. All six research sections are included in this local preview. Coverage is incomplete and remains subject to revision.
